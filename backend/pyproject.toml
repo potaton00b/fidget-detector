@@ -1,0 +1,12 @@
+[project]
+name = "fidget-detector-backend"
+version = "0.1.0"
+description = "Backend server for fidget-detector — receives EmotiBit sensor data and logs IMU streams."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.29.0",
+    "pydantic>=2.7.0",
+    "websockets>=12.0",
+    "numpy>=1.26",
+]
