@@ -1,0 +1,12 @@
+{
+  "name": "fidget-detector",
+  "version": "1.0.0",
+  "description": "Start both the Python backend and EmotiBit client with one command.",
+  "scripts": {
+    "postinstall": "cd emotibit-client && npm install && cd ../dashboard && npm install && cd ../backend && uv sync",
+    "start": "concurrently --names \"backend,client,dash\" --prefix-colors \"blue,green,magenta\" \"cd backend && uv run uvicorn server:app --port 8080\" \"cd emotibit-client && node client.js\" \"cd dashboard && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
