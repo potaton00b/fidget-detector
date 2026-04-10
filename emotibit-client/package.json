@@ -1,0 +1,12 @@
+{
+  "name": "fidget-detector-emotibit-client",
+  "version": "1.0.0",
+  "description": "EmotiBit UDP client for fidget-detector — discovers EmotiBit on local network and forwards sensor data to local Python backend.",
+  "main": "client.js",
+  "scripts": {
+    "start": "node client.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
