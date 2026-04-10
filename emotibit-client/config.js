@@ -35,7 +35,7 @@ module.exports = {
   ecRepeatCount:       10,    // Send EC connect packet this many times on discovery
   ecRepeatDelayMs:     100,   // Delay between repeated EC packets (ms)
   scanRetryDelayMs:    3000,  // Retry subnet scan after this delay if not found
-  probeTimeoutMs:      100,   // Timeout per IP during subnet scan
+  probeTimeoutMs:      2000,  // Timeout per IP during subnet scan (increased from 100 for parallel scan — revert if needed)
 
   // --- Subnet override (optional) ---
   // Set SUBNET to a prefix like '192.168.1' to skip auto-detection.
